@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy New Year 2026 - Simbulireki Wingard</title>
+  <meta name="description" content="Wishing you a prosperous and innovative 2026!">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --primary: #00d9ff;
+      --secondary: #00b8d4;
+      --accent: #00e5ff;
+      --gold: #a855f7;
+      --purple: #a855f7;
+      --dark: #000000;
+      --dark-light: #1a1a1a;
+      --light-bg: #000000;
+      --text: #f1f5f9;
+      --text-light: #94a3b8;
+      --border: #2a2a2a;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #000000;
+      color: var(--text);
+      line-height: 1.6;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at 20% 50%, rgba(0, 217, 255, 0.05) 0%, transparent 50%),
+                  radial-gradient(circle at 80% 80%, rgba(255, 215, 0, 0.05) 0%, transparent 50%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .firework {
+      position: fixed;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      animation: explode 1.5s ease-out infinite;
+      z-index: 0;
+    }
+
+    @keyframes explode {
+      0% {
+        transform: translate(0, 0) scale(1);
+        opacity: 1;
+      }
+      100% {
+        transform: translate(var(--tx), var(--ty)) scale(0);
+        opacity: 0;
+      }
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.95);
+      backdrop-filter: blur(10px);
+      z-index: 1000;
+      box-shadow: 0 2px 20px rgba(0, 217, 255, 0.1);
+      border-bottom: 1px solid rgba(0, 217, 255, 0.2);
+    }
+
+    nav .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 1rem 20px;
+      max-width: 1400px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text);
+      text-decoration: none;
+      transition: color 0.3s;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--primary);
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 100px 0 50px;
+    }
+
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .hero-text h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: var(--text);
+      line-height: 1.2;
+      animation: glow 2s ease-in-out infinite;
+    }
+
+    @keyframes glow {
+      0%, 100% {
+        text-shadow: 0 0 20px rgba(0, 217, 255, 0.5),
+                     0 0 40px rgba(0, 217, 255, 0.3);
+      }
+      50% {
+        text-shadow: 0 0 30px rgba(168, 85, 247, 0.6),
+                     0 0 60px rgba(168, 85, 247, 0.4);
+      }
+    }
+
+    .hero-text h1 .highlight {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--purple) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-text h2 {
+      font-size: 2rem;
+      margin-bottom: 1.8rem;
+      color: var(--text-light);
+      font-weight: 400;
+      min-height: 60px;
+    }
+
+    .hero-text h2 .typed {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    .hero-text p {
+      color: var(--text-light);
+      font-size: 1.15rem;
+      margin-bottom: 2.5rem;
+      line-height: 1.8;
+      max-width: 600px;
+    }
+
+    .hero-image {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-left: 2rem;
+    }
+
+    .image-wrapper {
+      position: relative;
+      width: 400px;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .image-wrapper::before {
+      content: '';
+      position: absolute;
+      width: 420px;
+      height: 420px;
+      border-radius: 50%;
+      background: conic-gradient(
+        from 0deg,
+        transparent 0deg 60deg,
+        #00d9ff 60deg 120deg,
+        #a855f7 120deg 180deg,
+        transparent 180deg 240deg,
+        #00d9ff 240deg 300deg,
+        #a855f7 300deg 360deg
+      );
+      animation: rotate 4s linear infinite;
+      z-index: -1;
+    }
+
+    @keyframes rotate {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .profile-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0, 217, 255, 0.4);
+      border: 4px solid #000000;
+      position: relative;
+    }
+
+    .profile-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .year-badge {
+      position: absolute;
+      bottom: -20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(135deg, var(--primary) 0%, var(--purple) 100%);
+      color: #000000;
+      padding: 0.8rem 2rem;
+      border-radius: 50px;
+      font-size: 1.5rem;
+      font-weight: 900;
+      box-shadow: 0 10px 40px rgba(168, 85, 247, 0.5);
+      animation: pulse 2s ease-in-out infinite;
+      z-index: 10;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: translateX(-50%) scale(1); }
+      50% { transform: translateX(-50%) scale(1.05); }
+    }
+
+    .sparkle {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      animation: sparkle 1.5s ease-in-out infinite;
+    }
+
+    .sparkle::before,
+    .sparkle::after {
+      content: '✨';
+      position: absolute;
+      font-size: 20px;
+    }
+
+    @keyframes sparkle {
+      0%, 100% {
+        opacity: 0;
+        transform: scale(0.5);
+      }
+      50% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .sparkle:nth-child(1) { top: 10%; left: 20%; animation-delay: 0s; }
+    .sparkle:nth-child(2) { top: 20%; right: 15%; animation-delay: 0.3s; }
+    .sparkle:nth-child(3) { bottom: 20%; left: 15%; animation-delay: 0.6s; }
+    .sparkle:nth-child(4) { bottom: 15%; right: 20%; animation-delay: 0.9s; }
+
+    /* Services Section */
+    .services-section {
+      padding: 80px 0;
+      background: rgba(0, 0, 0, 0.3);
+      position: relative;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+
+    .section-header h2 {
+      font-size: 2.8rem;
+      margin-bottom: 1rem;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--purple) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .section-header p {
+      color: var(--text-light);
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .service-card {
+      background: rgba(26, 26, 26, 0.6);
+      border: 1px solid rgba(0, 217, 255, 0.2);
+      border-radius: 16px;
+      padding: 2.5rem;
+      transition: all 0.4s ease;
+      backdrop-filter: blur(10px);
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--primary);
+      box-shadow: 0 12px 40px rgba(0, 217, 255, 0.3);
+      background: rgba(26, 26, 26, 0.8);
+    }
+
+    .service-icon {
+      font-size: 3rem;
+      margin-bottom: 1.5rem;
+      display: block;
+    }
+
+    .service-card h3 {
+      font-size: 1.8rem;
+      margin-bottom: 1.2rem;
+      color: var(--primary);
+    }
+
+    .service-card p {
+      color: var(--text-light);
+      margin-bottom: 1.5rem;
+      line-height: 1.7;
+    }
+
+    .service-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .service-list li {
+      color: var(--text-light);
+      padding: 0.6rem 0;
+      padding-left: 1.8rem;
+      position: relative;
+      line-height: 1.6;
+    }
+
+    .service-list li::before {
+      content: '▸';
+      position: absolute;
+      left: 0;
+      color: var(--purple);
+      font-weight: bold;
+    }
+
+    footer {
+      background: rgba(0, 0, 0, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 2rem 0;
+      margin-top: 4rem;
+      border-top: 1px solid rgba(0, 217, 255, 0.2);
+      text-align: center;
+    }
+
+    footer p {
+      color: var(--text-light);
+      margin-bottom: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero-content {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+
+      .hero-text h1 {
+        font-size: 2.5rem;
+      }
+
+      .hero-text h2 {
+        font-size: 1.5rem;
+      }
+
+      .image-wrapper {
+        width: 300px;
+        height: 300px;
+        margin: 0 auto;
+      }
+
+      .image-wrapper::before {
+        width: 320px;
+        height: 320px;
+      }
+
+      .year-badge {
+        font-size: 1.2rem;
+        padding: 0.6rem 1.5rem;
+      }
+
+      .hero-image {
+        padding-left: 0;
+      }
+
+      .section-header h2 {
+        font-size: 2rem;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .service-card {
+        padding: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container">
+      <ul class="nav-links">
+        <li><a href="#" class="active">Happy New Year 2026</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1><span class="highlight">Happy New Year 2026!</span></h1>
+          <h2>I'm <span class="highlight-word"> Wingard</span>, sending you <span class="typed"></span></h2>
+          <p>
+            As we step into this beautiful new year, I extend my warmest wishes to you and your loved ones. 
+            May 2026 be filled with endless possibilities, abundant blessings, and cherished moments that 
+            create lasting memories. I'm deeply grateful for your presence in my journey, and I look forward 
+            to witnessing all the wonderful things this year has in store for you. Here's to embracing new 
+            opportunities, celebrating successes, and creating a brighter future together. Wishing you 
+            boundless joy, excellent health, and remarkable prosperity throughout the year ahead! 🎉✨
+          </p>
+        </div>
+
+        <div class="hero-image">
+          <div class="image-wrapper">
+            <div class="sparkle"></div>
+            <div class="sparkle"></div>
+            <div class="sparkle"></div>
+            <div class="sparkle"></div>
+            <div class="profile-img">
+              <img src="assets/img/profile/image1.png" alt="Simbulireki Wingard">
+            </div>
+            <div class="year-badge">2026</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Think It. I Build It And Transform It.</h2>
+        <p>I specialize in creating powerful web solutions and custom business systems that help organizations thrive in the digital age.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <span class="service-icon">🌐</span>
+          <h3>Web Development</h3>
+          <p>Professional websites that elevate your brand and engage your audience with stunning design and seamless functionality.</p>
+          <ul class="service-list">
+            <li>Business websites that showcase your services and build trust</li>
+            <li>High-converting landing pages that turn visitors into customers</li>
+            <li>Professional portfolio websites for personal brands</li>
+            <li>E-commerce platforms to sell your products online</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <span class="service-icon">🏗️</span>
+          <h3>Business Management Systems</h3>
+          <p>Custom-built systems designed to streamline your operations and boost productivity across your organization.</p>
+          <ul class="service-list">
+            <li>School Management Systems for students, fees, and academic records</li>
+            <li>Clinic Management Systems for patient records, appointments, and billing</li>
+            <li>Hospital Management Systems for comprehensive healthcare operations</li>
+            <li>Inventory & Sales Systems to track stock and generate insights</li>
+            <li>Customer Relationship Management (CRM) solutions</li>
+            <li>Booking & Appointment Systems for service-based businesses</li>
+            <li>Point of Sale (POS) Systems for retail and restaurants</li>
+            <li>HR & Payroll Management Systems</li>
+            <li>Admin Dashboards for efficient data and user management</li>
+            <li>Custom ERP Solutions tailored to your business needs</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Simbulireki Wingard. Wishing You All the Best This Year!</p>
+      <p style="font-size: 0.9rem; margin-top: 1rem;">Kampala, Uganda | simbulirekiwinga@gmail.com | +256 785 380800</p>
+    </div>
+  </footer>
+
+  <script>
+    function createFirework() {
+      const firework = document.createElement('div');
+      firework.classList.add('firework');
+      
+      const colors = ['#00d9ff', '#00e5ff', '#a855f7', '#ff6b6b', '#4ecdc4'];
+      firework.style.background = colors[Math.floor(Math.random() * colors.length)];
+      
+      firework.style.left = Math.random() * window.innerWidth + 'px';
+      firework.style.top = Math.random() * window.innerHeight + 'px';
+      
+      const tx = (Math.random() - 0.5) * 200;
+      const ty = (Math.random() - 0.5) * 200;
+      firework.style.setProperty('--tx', tx + 'px');
+      firework.style.setProperty('--ty', ty + 'px');
+      
+      document.body.appendChild(firework);
+      
+      setTimeout(() => firework.remove(), 1500);
+    }
+
+    setInterval(createFirework, 300);
+
+    document.addEventListener('DOMContentLoaded', function() {
+      new Typed('.typed', {
+        strings: [
+          'warmest wishes',
+          'heartfelt blessings',
+          'sincere gratitude',
+          'joyful greetings',
+          'best wishes for success'
+        ],
+        typeSpeed: 50,
+        backSpeed: 30,
+        backDelay: 2000,
+        loop: true
+      });
+    });
+  </script>
+</body>
+</html>
